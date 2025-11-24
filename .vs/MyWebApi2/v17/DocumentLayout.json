@@ -1,0 +1,202 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\\u041C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\MyWebApi2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{821AB27F-BD66-424E-9D7A-3EF03021C570}|MyWebApi2\\MyWebApi2.csproj|c:\\users\\user\\desktop\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\mywebapi2\\mywebapi2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{821AB27F-BD66-424E-9D7A-3EF03021C570}|MyWebApi2\\MyWebApi2.csproj|solutionrelative:mywebapi2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{821AB27F-BD66-424E-9D7A-3EF03021C570}|MyWebApi2\\MyWebApi2.csproj|c:\\users\\user\\desktop\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\mywebapi2\\mywebapi2\\validators\\ordervalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{821AB27F-BD66-424E-9D7A-3EF03021C570}|MyWebApi2\\MyWebApi2.csproj|solutionrelative:mywebapi2\\validators\\ordervalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{821AB27F-BD66-424E-9D7A-3EF03021C570}|MyWebApi2\\MyWebApi2.csproj|c:\\users\\user\\desktop\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\mywebapi2\\mywebapi2\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{821AB27F-BD66-424E-9D7A-3EF03021C570}|MyWebApi2\\MyWebApi2.csproj|solutionrelative:mywebapi2\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{821AB27F-BD66-424E-9D7A-3EF03021C570}|MyWebApi2\\MyWebApi2.csproj|c:\\users\\user\\desktop\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\mywebapi2\\mywebapi2\\validators\\restaurantvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{821AB27F-BD66-424E-9D7A-3EF03021C570}|MyWebApi2\\MyWebApi2.csproj|solutionrelative:mywebapi2\\validators\\restaurantvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{821AB27F-BD66-424E-9D7A-3EF03021C570}|MyWebApi2\\MyWebApi2.csproj|c:\\users\\user\\desktop\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\mywebapi2\\mywebapi2\\data\\inmemorydata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{821AB27F-BD66-424E-9D7A-3EF03021C570}|MyWebApi2\\MyWebApi2.csproj|solutionrelative:mywebapi2\\data\\inmemorydata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{821AB27F-BD66-424E-9D7A-3EF03021C570}|MyWebApi2\\MyWebApi2.csproj|c:\\users\\user\\desktop\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\mywebapi2\\mywebapi2\\validators\\uservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{821AB27F-BD66-424E-9D7A-3EF03021C570}|MyWebApi2\\MyWebApi2.csproj|solutionrelative:mywebapi2\\validators\\uservalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{821AB27F-BD66-424E-9D7A-3EF03021C570}|MyWebApi2\\MyWebApi2.csproj|c:\\users\\user\\desktop\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\mywebapi2\\mywebapi2\\controllers\\restaurantcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{821AB27F-BD66-424E-9D7A-3EF03021C570}|MyWebApi2\\MyWebApi2.csproj|solutionrelative:mywebapi2\\controllers\\restaurantcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{821AB27F-BD66-424E-9D7A-3EF03021C570}|MyWebApi2\\MyWebApi2.csproj|c:\\users\\user\\desktop\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\mywebapi2\\mywebapi2\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{821AB27F-BD66-424E-9D7A-3EF03021C570}|MyWebApi2\\MyWebApi2.csproj|solutionrelative:mywebapi2\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{821AB27F-BD66-424E-9D7A-3EF03021C570}|MyWebApi2\\MyWebApi2.csproj|c:\\users\\user\\desktop\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\mywebapi2\\mywebapi2\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{821AB27F-BD66-424E-9D7A-3EF03021C570}|MyWebApi2\\MyWebApi2.csproj|solutionrelative:mywebapi2\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{821AB27F-BD66-424E-9D7A-3EF03021C570}|MyWebApi2\\MyWebApi2.csproj|c:\\users\\user\\desktop\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\mywebapi2\\mywebapi2\\models\\restaurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{821AB27F-BD66-424E-9D7A-3EF03021C570}|MyWebApi2\\MyWebApi2.csproj|solutionrelative:mywebapi2\\models\\restaurant.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{821AB27F-BD66-424E-9D7A-3EF03021C570}|MyWebApi2\\MyWebApi2.csproj|c:\\users\\user\\desktop\\\u043C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\mywebapi2\\mywebapi2\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{821AB27F-BD66-424E-9D7A-3EF03021C570}|MyWebApi2\\MyWebApi2.csproj|solutionrelative:mywebapi2\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RestaurantValidator.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u041C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\MyWebApi2\\MyWebApi2\\Validators\\RestaurantValidator.cs",
+              "RelativeDocumentMoniker": "MyWebApi2\\Validators\\RestaurantValidator.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u041C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\MyWebApi2\\MyWebApi2\\Validators\\RestaurantValidator.cs",
+              "RelativeToolTip": "MyWebApi2\\Validators\\RestaurantValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T21:39:13.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderValidator.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u041C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\MyWebApi2\\MyWebApi2\\Validators\\OrderValidator.cs",
+              "RelativeDocumentMoniker": "MyWebApi2\\Validators\\OrderValidator.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u041C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\MyWebApi2\\MyWebApi2\\Validators\\OrderValidator.cs",
+              "RelativeToolTip": "MyWebApi2\\Validators\\OrderValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T21:32:06.649Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u041C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\MyWebApi2\\MyWebApi2\\Program.cs",
+              "RelativeDocumentMoniker": "MyWebApi2\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u041C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\MyWebApi2\\MyWebApi2\\Program.cs",
+              "RelativeToolTip": "MyWebApi2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T21:16:51.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UserValidator.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u041C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\MyWebApi2\\MyWebApi2\\Validators\\UserValidator.cs",
+              "RelativeDocumentMoniker": "MyWebApi2\\Validators\\UserValidator.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u041C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\MyWebApi2\\MyWebApi2\\Validators\\UserValidator.cs",
+              "RelativeToolTip": "MyWebApi2\\Validators\\UserValidator.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T21:31:28.935Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RestaurantController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u041C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\MyWebApi2\\MyWebApi2\\Controllers\\RestaurantController.cs",
+              "RelativeDocumentMoniker": "MyWebApi2\\Controllers\\RestaurantController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u041C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\MyWebApi2\\MyWebApi2\\Controllers\\RestaurantController.cs",
+              "RelativeToolTip": "MyWebApi2\\Controllers\\RestaurantController.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAiwDMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T21:30:31.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u041C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\MyWebApi2\\MyWebApi2\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "MyWebApi2\\Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u041C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\MyWebApi2\\MyWebApi2\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "MyWebApi2\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T21:29:16.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InMemoryData.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u041C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\MyWebApi2\\MyWebApi2\\Data\\InMemoryData.cs",
+              "RelativeDocumentMoniker": "MyWebApi2\\Data\\InMemoryData.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u041C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\MyWebApi2\\MyWebApi2\\Data\\InMemoryData.cs",
+              "RelativeToolTip": "MyWebApi2\\Data\\InMemoryData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T21:39:41.616Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u041C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\MyWebApi2\\MyWebApi2\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "MyWebApi2\\Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u041C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\MyWebApi2\\MyWebApi2\\Controllers\\UserController.cs",
+              "RelativeToolTip": "MyWebApi2\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T21:28:28.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Restaurant.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u041C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\MyWebApi2\\MyWebApi2\\Models\\Restaurant.cs",
+              "RelativeDocumentMoniker": "MyWebApi2\\Models\\Restaurant.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u041C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\MyWebApi2\\MyWebApi2\\Models\\Restaurant.cs",
+              "RelativeToolTip": "MyWebApi2\\Models\\Restaurant.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T21:27:47.874Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u041C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\MyWebApi2\\MyWebApi2\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "MyWebApi2\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u041C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\MyWebApi2\\MyWebApi2\\Models\\Order.cs",
+              "RelativeToolTip": "MyWebApi2\\Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T21:26:39.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\\u041C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\MyWebApi2\\MyWebApi2\\Models\\User.cs",
+              "RelativeDocumentMoniker": "MyWebApi2\\Models\\User.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\\u041C\u043E\u0434\u0435\u043B\u044E\u0432\u0430\u043D\u043D\u044F\\MyWebApi2\\MyWebApi2\\Models\\User.cs",
+              "RelativeToolTip": "MyWebApi2\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T21:23:40.803Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
